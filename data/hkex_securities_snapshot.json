@@ -840,7 +840,7 @@
     "ccass": "Y"
   },
   "00167": {
-    "name": "IDT INT'L",
+    "name": "IDT INT'L-500",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -6894,7 +6894,7 @@
     "ccass": "Y"
   },
   "01560": {
-    "name": "STAR GROUP-NEW",
+    "name": "STAR GROUP ASIA",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -7308,7 +7308,7 @@
     "ccass": "Y"
   },
   "01657": {
-    "name": "SG GROUP HLDGS",
+    "name": "SEFON HOLDINGS",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -10044,7 +10044,7 @@
     "ccass": "Y"
   },
   "02299": {
-    "name": "BILLION IND-NEW",
+    "name": "BILLION IND",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -10723,12 +10723,6 @@
   },
   "02477": {
     "name": "WELLCELL HOLD",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "02479": {
-    "name": "TIANJUDIHE",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -11754,7 +11748,7 @@
     "ccass": "Y"
   },
   "02723": {
-    "name": "DEEPZERO-NEW",
+    "name": "DEEPZERO",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -11957,24 +11951,6 @@
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
   },
-  "02942": {
-    "name": "STAR GROUP-OLD",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "02943": {
-    "name": "BILLION IND-OLD",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "02947": {
-    "name": "DEEPZERO-OLD",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
   "02948": {
     "name": "TR INTERIOR-OLD",
     "category": "Equity",
@@ -11995,12 +11971,6 @@
   },
   "02953": {
     "name": "BRIGHT FUT RTS",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "02955": {
-    "name": "JINXUN RES-200",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -12029,8 +11999,26 @@
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
   },
-  "02981": {
-    "name": "GRAND OCEAN RTS",
+  "02960": {
+    "name": "EASYHOLD GP RTS",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "02962": {
+    "name": "FLOWING CLO RTS",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "02963": {
+    "name": "STAR SHINE HLDG",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "02964": {
+    "name": "IDT INT'L-18K",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -12043,12 +12031,6 @@
   },
   "02984": {
     "name": "NEW RAY MED-8K",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "02996": {
-    "name": "GOLDENPOWER RTS",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -12462,7 +12444,7 @@
     "ccass": "Y"
   },
   "03636": {
-    "name": "JINXUN RES-500",
+    "name": "JINXUN RESOURCE",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -14814,7 +14796,7 @@
     "ccass": "Y"
   },
   "08159": {
-    "name": "CU VENTURE-NEW",
+    "name": "CU VENTURE INV",
     "category": "Equity",
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
@@ -14970,7 +14952,7 @@
     "ccass": "Y"
   },
   "08206": {
-    "name": "S ROBOT EDU-NEW",
+    "name": "S ROBOT EDU",
     "category": "Equity",
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
@@ -15444,7 +15426,7 @@
     "ccass": "Y"
   },
   "08366": {
-    "name": "ZJ UNITED INV",
+    "name": "ZJ UNITED I-NEW",
     "category": "Equity",
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
@@ -15977,26 +15959,20 @@
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
   },
-  "08552": {
-    "name": "CU VENTURE-OLD",
-    "category": "Equity",
-    "sub_category": "Equity Securities (GEM)",
-    "ccass": "Y"
-  },
-  "08556": {
-    "name": "S ROBOT EDU-OLD",
-    "category": "Equity",
-    "sub_category": "Equity Securities (GEM)",
-    "ccass": "Y"
-  },
   "08557": {
-    "name": "ZJ UNITED INV",
+    "name": "ZJ UNITED I-OLD",
     "category": "Equity",
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
   },
   "08561": {
     "name": "OCEAN STAR TECH",
+    "category": "Equity",
+    "sub_category": "Equity Securities (GEM)",
+    "ccass": "Y"
+  },
+  "08575": {
+    "name": "ZJ UNITED I RTS",
     "category": "Equity",
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"

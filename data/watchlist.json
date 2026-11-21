@@ -19294,6 +19294,13 @@
     "sub_category": "Equity Securities (GEM)"
   },
   {
+    "code": "08575",
+    "name": "ZJ UNITED I RTS",
+    "tier": "HIGH",
+    "source": "AUTO-DISCOVERED 2026-11-21 (HKEX ListOfSecurities)",
+    "sub_category": "Equity Securities (GEM)"
+  },
+  {
     "code": "08577",
     "name": "BRIGHTSTAR TECH",
     "tier": "HIGH",
