@@ -1860,7 +1860,7 @@
     "ccass": "Y"
   },
   "00381": {
-    "name": "AOM INT'L",
+    "name": "AOM INT'L-NEW",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -5586,7 +5586,7 @@
     "ccass": "Y"
   },
   "01236": {
-    "name": "LDROBOT",
+    "name": "LDROBOT-100",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -6828,7 +6828,7 @@
     "ccass": "Y"
   },
   "01546": {
-    "name": "THELLOY DEV",
+    "name": "FORTUNE PEACE D",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -7668,7 +7668,7 @@
     "ccass": "Y"
   },
   "01735": {
-    "name": "CENTRAL NEW EGY",
+    "name": "CENTRAL AI",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -8083,6 +8083,12 @@
   },
   "01820": {
     "name": "PM PACKAGING",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "01821": {
+    "name": "CTG HKM",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -9150,7 +9156,7 @@
     "ccass": "Y"
   },
   "02080": {
-    "name": "AUX INTL",
+    "name": "ISUCAL",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -11826,7 +11832,7 @@
     "ccass": "Y"
   },
   "02797": {
-    "name": "QIYUNSHAN FOOD",
+    "name": "QIYUNSHAN-100",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -11951,12 +11957,6 @@
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
   },
-  "02948": {
-    "name": "TR INTERIOR-OLD",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
   "02951": {
     "name": "COOLPAD GP-4K",
     "category": "Equity",
@@ -11965,12 +11965,6 @@
   },
   "02952": {
     "name": "GROWN UP GP-OLD",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "02953": {
-    "name": "BRIGHT FUT RTS",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -11994,19 +11988,7 @@
     "ccass": "Y"
   },
   "02959": {
-    "name": "AOM INT'L",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "02960": {
-    "name": "EASYHOLD GP RTS",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "02962": {
-    "name": "FLOWING CLO RTS",
+    "name": "AOM INT'L-OLD",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -12023,6 +12005,36 @@
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
   },
+  "02965": {
+    "name": "LDROBOT-200",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "02966": {
+    "name": "ASIASEC PPT",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "02970": {
+    "name": "CH CASTSON 81",
+    "category": "Equity",
+    "sub_category": "Investment Companies",
+    "ccass": "Y"
+  },
+  "02972": {
+    "name": "QIYUNSHAN-500",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "02975": {
+    "name": "TA YANG GP RTS",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
   "02982": {
     "name": "GRAND OCEAN-4K",
     "category": "Equity",
@@ -12031,12 +12043,6 @@
   },
   "02984": {
     "name": "NEW RAY MED-8K",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "02998": {
-    "name": "GOLDENPOWER-4K",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -12918,7 +12924,7 @@
     "ccass": "Y"
   },
   "03919": {
-    "name": "GOLDENPOWER-2K",
+    "name": "GOLDENPOWER",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -13344,7 +13350,7 @@
     "ccass": "Y"
   },
   "06162": {
-    "name": "TR INTERIOR-NEW",
+    "name": "TR INTERIORS",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -15228,7 +15234,7 @@
     "ccass": "Y"
   },
   "08297": {
-    "name": "OCEAN STAR TECH",
+    "name": "OCEAN STAR-NEW",
     "category": "Equity",
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
@@ -15966,13 +15972,13 @@
     "ccass": "Y"
   },
   "08561": {
-    "name": "OCEAN STAR TECH",
+    "name": "OCEAN STAR-OLD",
     "category": "Equity",
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
   },
-  "08575": {
-    "name": "ZJ UNITED I RTS",
+  "08586": {
+    "name": "HUA XIA WATER",
     "category": "Equity",
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
@@ -16591,6 +16597,12 @@
   },
   "09939": {
     "name": "KINTOR PHARMA-B",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "09941": {
+    "name": "SINOTAUPHARMA-B",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"

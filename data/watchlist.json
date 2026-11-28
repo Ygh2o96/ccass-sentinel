@@ -9550,6 +9550,13 @@
     "sub_category": "Equity Securities (Main Board)"
   },
   {
+    "code": "01821",
+    "name": "CTG HKM",
+    "tier": "HIGH",
+    "source": "AUTO-DISCOVERED 2026-11-28 (HKEX ListOfSecurities)",
+    "sub_category": "Equity Securities (Main Board)"
+  },
+  {
     "code": "01822",
     "name": "CHINA WOOD INT",
     "tier": "HIGH",
@@ -19350,6 +19357,13 @@
     "sub_category": "Equity Securities (GEM)"
   },
   {
+    "code": "08586",
+    "name": "HUA XIA WATER",
+    "tier": "HIGH",
+    "source": "AUTO-DISCOVERED 2026-11-28 (HKEX ListOfSecurities)",
+    "sub_category": "Equity Securities (GEM)"
+  },
+  {
     "code": "08600",
     "name": "WLS HOLDINGS",
     "tier": "HIGH",
@@ -20064,6 +20078,13 @@
     "name": "KINTOR PHARMA-B",
     "tier": "HIGH",
     "source": "AUTO-DISCOVERED 2026-04-11 (HKEX ListOfSecurities)",
+    "sub_category": "Equity Securities (Main Board)"
+  },
+  {
+    "code": "09941",
+    "name": "SINOTAUPHARMA-B",
+    "tier": "HIGH",
+    "source": "AUTO-DISCOVERED 2026-11-28 (HKEX ListOfSecurities)",
     "sub_category": "Equity Securities (Main Board)"
   },
   {
