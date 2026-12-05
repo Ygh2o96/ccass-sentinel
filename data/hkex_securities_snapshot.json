@@ -258,7 +258,7 @@
     "ccass": "Y"
   },
   "00053": {
-    "name": "GUOCO GROUP",
+    "name": "GUOCO GP-100",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -312,7 +312,7 @@
     "ccass": "Y"
   },
   "00065": {
-    "name": "GRAND OCEAN-5K",
+    "name": "GRAND OCEAN AR",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -6078,7 +6078,7 @@
     "ccass": "Y"
   },
   "01351": {
-    "name": "BRIGHT FUT-NEW",
+    "name": "BRIGHT FUTURE",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -6420,7 +6420,7 @@
     "ccass": "Y"
   },
   "01440": {
-    "name": "STAR SHINE HLDG",
+    "name": "STAR SHINE-NEW",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -7590,7 +7590,7 @@
     "ccass": "Y"
   },
   "01719": {
-    "name": "CIL GROUP",
+    "name": "CIL GROUP-10K",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -8178,7 +8178,7 @@
     "ccass": "Y"
   },
   "01842": {
-    "name": "GROWN UP GP-NEW",
+    "name": "GROWN UP GROUP",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -10344,7 +10344,7 @@
     "ccass": "Y"
   },
   "02369": {
-    "name": "COOLPAD GP-5K",
+    "name": "COOLPAD GROUP",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -11952,37 +11952,13 @@
     "ccass": "Y"
   },
   "02899": {
-    "name": "ZIJIN MIN-500",
+    "name": "ZIJIN MINING",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
   },
-  "02951": {
-    "name": "COOLPAD GP-4K",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "02952": {
-    "name": "GROWN UP GP-OLD",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "02956": {
-    "name": "BRIGHT FUT-OLD",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "02957": {
-    "name": "CMOC-3000",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "02958": {
-    "name": "ZIJIN MIN-2K",
+  "02946": {
+    "name": "MOON INC RTS",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -11994,7 +11970,7 @@
     "ccass": "Y"
   },
   "02963": {
-    "name": "STAR SHINE HLDG",
+    "name": "STAR SHINE-OLD",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -12029,20 +12005,32 @@
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
   },
+  "02974": {
+    "name": "FAR INTL RTS",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
   "02975": {
     "name": "TA YANG GP RTS",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
   },
-  "02982": {
-    "name": "GRAND OCEAN-4K",
+  "02976": {
+    "name": "GUOCO GP-1000",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
   },
-  "02984": {
-    "name": "NEW RAY MED-8K",
+  "02977": {
+    "name": "CIL GROUP-4K",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "02979": {
+    "name": "EXTRAWELL PHAR",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -12073,6 +12061,12 @@
   },
   "03268": {
     "name": "MEIG",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "03275": {
+    "name": "MICROINTELLIGEN",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -12277,6 +12271,12 @@
   },
   "03363": {
     "name": "ZHENGYE INT'L",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "03364": {
+    "name": "YUEN KEE FOOD",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -12595,6 +12595,12 @@
   },
   "03700": {
     "name": "INKEVERSE",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "03707": {
+    "name": "SSI NEWMATERIAL",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -13032,7 +13038,7 @@
     "ccass": "Y"
   },
   "03993": {
-    "name": "CMOC-500",
+    "name": "CMOC",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -13260,7 +13266,7 @@
     "ccass": "Y"
   },
   "06108": {
-    "name": "NEW RAY MED-10K",
+    "name": "NEW RAY MEDIC",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"

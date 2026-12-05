@@ -14624,6 +14624,13 @@
     "tier": "STANDARD"
   },
   {
+    "code": "03275",
+    "name": "MICROINTELLIGEN",
+    "tier": "HIGH",
+    "source": "AUTO-DISCOVERED 2026-12-05 (HKEX ListOfSecurities)",
+    "sub_category": "Equity Securities (Main Board)"
+  },
+  {
     "code": "03277",
     "name": "GPIXEL",
     "tier": "HIGH",
@@ -14853,6 +14860,13 @@
     "name": "ZHENGYE INT'L",
     "tier": "HIGH",
     "source": "AUTO-DISCOVERED 2026-04-11 (HKEX ListOfSecurities)",
+    "sub_category": "Equity Securities (Main Board)"
+  },
+  {
+    "code": "03364",
+    "name": "YUEN KEE FOOD",
+    "tier": "HIGH",
+    "source": "AUTO-DISCOVERED 2026-12-05 (HKEX ListOfSecurities)",
     "sub_category": "Equity Securities (Main Board)"
   },
   {
@@ -15216,6 +15230,13 @@
     "name": "INKEVERSE",
     "tier": "HIGH",
     "source": "AUTO-DISCOVERED 2026-04-11 (HKEX ListOfSecurities)",
+    "sub_category": "Equity Securities (Main Board)"
+  },
+  {
+    "code": "03707",
+    "name": "SSI NEWMATERIAL",
+    "tier": "HIGH",
+    "source": "AUTO-DISCOVERED 2026-12-05 (HKEX ListOfSecurities)",
     "sub_category": "Equity Securities (Main Board)"
   },
   {
