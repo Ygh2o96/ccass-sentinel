@@ -840,7 +840,7 @@
     "ccass": "Y"
   },
   "00167": {
-    "name": "IDT INT'L-500",
+    "name": "IDT INT'L",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -1182,7 +1182,7 @@
     "ccass": "Y"
   },
   "00241": {
-    "name": "ALI HEALTH",
+    "name": "ALI HEALTH-500",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -1332,7 +1332,7 @@
     "ccass": "Y"
   },
   "00271": {
-    "name": "ASIASEC PPT",
+    "name": "ASIASEC PPT-NEW",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -2195,12 +2195,6 @@
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
   },
-  "00468": {
-    "name": "GAPACK",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
   "00470": {
     "name": "WUXI LEAD",
     "category": "Equity",
@@ -2891,12 +2885,6 @@
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
   },
-  "00626": {
-    "name": "PUBLIC FIN HOLD",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
   "00627": {
     "name": "VISION SYNERGY",
     "category": "Equity",
@@ -3271,12 +3259,6 @@
   },
   "00707": {
     "name": "ATV HOLDINGS",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "00708": {
-    "name": "EVERG VEHICLE",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -3684,7 +3666,7 @@
     "ccass": "Y"
   },
   "00810": {
-    "name": "CH CASTSON 81",
+    "name": "CH CASTSON-NEW",
     "category": "Equity",
     "sub_category": "Investment Companies",
     "ccass": "Y"
@@ -4110,7 +4092,7 @@
     "ccass": "Y"
   },
   "00899": {
-    "name": "ZHONG JIA GX",
+    "name": "YOU YOU HLDGS",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -4411,6 +4393,12 @@
   },
   "00976": {
     "name": "CHIHO ENV",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "00977": {
+    "name": "KUXIN",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -7326,7 +7314,7 @@
     "ccass": "Y"
   },
   "01661": {
-    "name": "CH FRONTIER TEC",
+    "name": "CH FRONTIER-2K",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -10602,7 +10590,7 @@
     "ccass": "Y"
   },
   "02432": {
-    "name": "DOBOT",
+    "name": "DOBOT-100",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -11957,12 +11945,6 @@
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
   },
-  "02946": {
-    "name": "MOON INC RTS",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
   "02959": {
     "name": "AOM INT'L-OLD",
     "category": "Equity",
@@ -11975,12 +11957,6 @@
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
   },
-  "02964": {
-    "name": "IDT INT'L-18K",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
   "02965": {
     "name": "LDROBOT-200",
     "category": "Equity",
@@ -11988,25 +11964,19 @@
     "ccass": "Y"
   },
   "02966": {
-    "name": "ASIASEC PPT",
+    "name": "ASIASEC PPT-OLD",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
   },
   "02970": {
-    "name": "CH CASTSON 81",
+    "name": "CH CASTSON-OLD",
     "category": "Equity",
     "sub_category": "Investment Companies",
     "ccass": "Y"
   },
   "02972": {
     "name": "QIYUNSHAN-500",
-    "category": "Equity",
-    "sub_category": "Equity Securities (Main Board)",
-    "ccass": "Y"
-  },
-  "02974": {
-    "name": "FAR INTL RTS",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -12031,6 +12001,30 @@
   },
   "02979": {
     "name": "EXTRAWELL PHAR",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "02980": {
+    "name": "ASIASEC PPT RTS",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "02983": {
+    "name": "CH FRONTIER-6K",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "02985": {
+    "name": "ALI HEALTH-2000",
+    "category": "Equity",
+    "sub_category": "Equity Securities (Main Board)",
+    "ccass": "Y"
+  },
+  "02987": {
+    "name": "DOBOT-200",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -13164,7 +13158,7 @@
     "ccass": "Y"
   },
   "06063": {
-    "name": "LOTUS HORIZON",
+    "name": "CHINA DAIRY",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"
@@ -14705,12 +14699,6 @@
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
   },
-  "08130": {
-    "name": "DADI INTL GROUP",
-    "category": "Equity",
-    "sub_category": "Equity Securities (GEM)",
-    "ccass": "Y"
-  },
   "08131": {
     "name": "NOVATECH INTEL",
     "category": "Equity",
@@ -14760,7 +14748,7 @@
     "ccass": "Y"
   },
   "08146": {
-    "name": "GRACEWINE",
+    "name": "CBF HOLDINGS",
     "category": "Equity",
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
@@ -14845,12 +14833,6 @@
   },
   "08169": {
     "name": "ECO-TEK HLDGS",
-    "category": "Equity",
-    "sub_category": "Equity Securities (GEM)",
-    "ccass": "Y"
-  },
-  "08172": {
-    "name": "LAJIN ENT",
     "category": "Equity",
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
@@ -15438,7 +15420,7 @@
     "ccass": "Y"
   },
   "08366": {
-    "name": "ZJ UNITED I-NEW",
+    "name": "ZJ UNITED INV",
     "category": "Equity",
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
@@ -15528,7 +15510,7 @@
     "ccass": "Y"
   },
   "08401": {
-    "name": "HUA XIA WATER",
+    "name": "HUA XIA-NEW",
     "category": "Equity",
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
@@ -15971,12 +15953,6 @@
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
   },
-  "08557": {
-    "name": "ZJ UNITED I-OLD",
-    "category": "Equity",
-    "sub_category": "Equity Securities (GEM)",
-    "ccass": "Y"
-  },
   "08561": {
     "name": "OCEAN STAR-OLD",
     "category": "Equity",
@@ -15984,7 +15960,13 @@
     "ccass": "Y"
   },
   "08586": {
-    "name": "HUA XIA WATER",
+    "name": "HUA XIA-OLD",
+    "category": "Equity",
+    "sub_category": "Equity Securities (GEM)",
+    "ccass": "Y"
+  },
+  "08588": {
+    "name": "REACH NEW H RTS",
     "category": "Equity",
     "sub_category": "Equity Securities (GEM)",
     "ccass": "Y"
@@ -16446,7 +16428,7 @@
     "ccass": "Y"
   },
   "09893": {
-    "name": "PIZU GROUP",
+    "name": "PIZU HOLDINGS",
     "category": "Equity",
     "sub_category": "Equity Securities (Main Board)",
     "ccass": "Y"

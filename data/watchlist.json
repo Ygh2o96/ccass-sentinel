@@ -5243,6 +5243,13 @@
     "sub_category": "Equity Securities (Main Board)"
   },
   {
+    "code": "00977",
+    "name": "KUXIN",
+    "tier": "HIGH",
+    "source": "AUTO-DISCOVERED 2026-12-13 (HKEX ListOfSecurities)",
+    "sub_category": "Equity Securities (Main Board)"
+  },
+  {
     "code": "00978",
     "name": "CHI MER LAND",
     "tier": "HIGH",
@@ -19382,6 +19389,13 @@
     "name": "HUA XIA WATER",
     "tier": "HIGH",
     "source": "AUTO-DISCOVERED 2026-11-28 (HKEX ListOfSecurities)",
+    "sub_category": "Equity Securities (GEM)"
+  },
+  {
+    "code": "08588",
+    "name": "REACH NEW H RTS",
+    "tier": "HIGH",
+    "source": "AUTO-DISCOVERED 2026-12-13 (HKEX ListOfSecurities)",
     "sub_category": "Equity Securities (GEM)"
   },
   {
